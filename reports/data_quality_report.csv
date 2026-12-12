@@ -1,0 +1,20 @@
+Column,Data Type,Missing Values,Missing Percentage,Unique Values
+REGION,str,0,0.0,1
+YEAR,int64,0,0.0,115
+JAN,float64,0,0.0,99
+FEB,float64,0,0.0,93
+MAR,float64,0,0.0,104
+APR,float64,0,0.0,103
+MAY,float64,0,0.0,104
+JUN,float64,0,0.0,114
+JUL,float64,0,0.0,112
+AUG,float64,0,0.0,112
+SEP,float64,0,0.0,111
+OCT,float64,0,0.0,105
+NOV,float64,0,0.0,106
+DEC,float64,0,0.0,90
+ANNUAL,float64,0,0.0,115
+Jan-Feb,float64,0,0.0,105
+Mar-May,float64,0,0.0,107
+Jun-Sep,float64,0,0.0,114
+Oct-Dec,float64,0,0.0,110
